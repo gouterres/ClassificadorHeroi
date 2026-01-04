@@ -1,13 +1,13 @@
-public class ClassificadorHeroi {
+public class DesafioDio{
 
     public static void main(String[] args) {
 
-        // Variáveis
+        
         String nome = "Maicon";
         int xp = 3500;
         String nivel;
 
-        // Estrutura de decisão
+        
         if (xp < 1000) {
             nivel = "Ferro";
         } else if (xp >= 1001 && xp <= 2000) {
@@ -26,7 +26,7 @@ public class ClassificadorHeroi {
             nivel = "Radiante";
         }
 
-        // Saída
+        
         System.out.println("O Herói de nome " + nome + " está no nível de " + nivel);
     }
 }
